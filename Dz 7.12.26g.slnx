@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="ImageClassificationDemo/ImageClassificationDemo.csproj" />
+  <Project Path="ImageClassifier.Core/ImageClassifier.Core.csproj" />
+  <Project Path="ImageClassifier.Wpf/ImageClassifier.Wpf.csproj" />
+</Solution>
